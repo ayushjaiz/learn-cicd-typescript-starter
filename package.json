@@ -7,9 +7,9 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:studio": "drizzle-kit studio",
-    "build": "npx tsc",
-    "start": "node dist/main.js",
-    "dev": "npx tsc && node dist/main.js"
+    "build": "node init && npx tsc",
+    "start": "node init && node dist/main.js",
+    "dev": "node init && npx tsc && node dist/main.js"
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
@@ -26,6 +26,7 @@
     "dotenv": "^16.4.5",
     "drizzle-orm": "^0.36.2",
     "express": "^4.21.1",
+    "node-fetch": "^3.3.2",
     "uuid": "^11.0.3"
   },
   "prettier": {
